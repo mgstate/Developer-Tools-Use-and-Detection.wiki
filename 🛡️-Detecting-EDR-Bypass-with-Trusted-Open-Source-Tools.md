@@ -282,7 +282,7 @@ The following code snippet from `sliver/client/command/exec/commands.go` demonst
 #### Environment 2: CrowdStrike Falcon Only
 ![Rapid7 Environment](https://github.com/user-attachments/assets/58d2c5ea-cf3d-4927-ad59-4b5c88eff03f)
 
-*Figure 6: Combined Falcon and Rapid7 deployment*
+*Figure 6: Crowdstrike Falcon*
 
 **Results:** Partial detection - network anomalies flagged
 **Analysis:** Behavioral analysis detected unusual network patterns
