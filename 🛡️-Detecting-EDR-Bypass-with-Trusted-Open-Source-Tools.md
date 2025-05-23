@@ -120,8 +120,6 @@ https --lport 443 --lhost 0.0.0.0
 
 ```
 
-📖 **Reference:** [Sliver Documentation - Listeners](https://sliver.sh/docs?name=HTTP%28S%29%20C2)
-
 ---
 
 ### Step 3: Generate Optimized Python Stager
@@ -359,13 +357,13 @@ DeviceNetworkEvents
 ### Immediate Actions (0-24 hours)
 
 1. **Deploy Enhanced KQL Rules**
-   ```kusto
-   // Emergency detection rule for Python injection
-   DeviceEvents
-   | where ActionType in ("CreateRemoteThreadApiCall", "WriteProcessMemoryApiCall")
-   | where InitiatingProcessFileName =~ "python.exe"
-   | where FileName !in~ ("python.exe", "pythonw.exe")
-   ```
+```kusto
+// Emergency detection rule for Python injection
+DeviceEvents
+| where ActionType in ("CreateRemoteThreadApiCall", "WriteProcessMemoryApiCall")
+| where InitiatingProcessFileName =~ "python.exe"
+| where FileName !in~ ("python.exe", "pythonw.exe")
+```
 
 2. **Enable Process Monitoring**
    - Configure Sysmon with detailed process creation logging
@@ -397,7 +395,7 @@ DeviceNetworkEvents
 ## 🔗 References
 
 ### Primary Sources
-- 📖 [Sliver Framework Documentation](https://sliver.sh/docs/)
+- 📖 [Sliver Framework Documentation](https://sliver.sh/docs)
 - 🧬 [PyramidC2 Official Repository](https://github.com/naksyn/Pyramid)
 - 🐍 [Python 3.11 Official Documentation](https://docs.python.org/3.11/)
 - 🔐 [OpenSSL Documentation](https://www.openssl.org/docs/)
