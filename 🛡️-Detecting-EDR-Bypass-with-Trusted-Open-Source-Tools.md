@@ -150,7 +150,7 @@ pip3.11 install -r requirements.txt --upgrade
 
 # Edit shellcode module
 vim Server/Modules/shellcode.py
-# Insert optimized shellcode from Step 4
+# Insert shellcode from Step 1
 ```
 
 **PyramidC2 Directory Structure:**
