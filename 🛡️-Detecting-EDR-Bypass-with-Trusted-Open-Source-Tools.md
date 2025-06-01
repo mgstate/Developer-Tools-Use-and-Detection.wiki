@@ -6,8 +6,8 @@
 **A World-Class Defender's Guide to Recognizing Python In-Memory Payload Delivery and Process Injection in the Age of Open-Source C2 Frameworks**
 
 **Authors:** Mike Gibbs, Jake K.
+
 **Target Audience:** Elite Red Teams, Blue Teams & Security Researchers  
-**Classification:** Advanced Technical Research  
 
 ![Version](https://img.shields.io/badge/Version-1.0-blue.svg)
 ![Research](https://img.shields.io/badge/Research-Active-green.svg)
